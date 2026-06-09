@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hair Braids | Request Appointment</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:24px; max-width:760px; }
+    label { display:block; margin: 12px 0 6px; font-weight:600; }
+    input, select, textarea {
+      width:100%; padding:10px; border:1px solid #ddd; border-radius:10px;
+      font-size:16px;
+    }
+    button {
+      margin-top:14px; padding:12px 14px; border:0; border-radius:10px;
+      background:#111; color:#fff; font-weight:700; cursor:pointer;
+    }
+    .muted { color:#555; font-size:14px; }
+  </style>
+</head>
+<body>
+
+  <h1>Request an Appointment</h1>
+  <p class="muted">Fill this out and we’ll confirm your time by text/email.</p>
+
+  <!-- Netlify Forms: works when hosted on Netlify -->
+  <form name="braids-appointments" method="POST" data-netlify="true">
+    <input type="hidden" name="form-name" value="braids-appointments" />
+
+    <label for="name">Full Name</label>
+    <input id="name" name="name" required />
+
+    <label for="contact">Phone or Email</label>
+    <input id="contact" name="contact" required />
+
+    <label for="service">Service</label>
+    <select id="service" name="service" required>
+      <option value="">Select…</option>
+      <option>Knotless Braids</option>
+      <option>Stitch Braids</option>
+      <option>Goddess / Boho</option>
+    </select>
+
+    <label for="date">Preferred Date</label>
+    <input id="date" name="date" type="date" required />
+
+    <label for="time">Preferred Time</label>
+    <input id="time" name="time" type="time" required />
+
+    <label for="notes">Notes (length, size, color, etc.)</label>
+    <textarea id="notes" name="notes" rows="4"></textarea>
+
+    <button type="submit">Send Request</button>
+  </form>
+
+  <p class="muted" style="margin-top:14px;">
+    Note: This is a request form, not an instant booking calendar. For automatic confirmations + reminders,
+    use Calendly/Square/Fresha.
+  </p>
+
+</body>
+</html>

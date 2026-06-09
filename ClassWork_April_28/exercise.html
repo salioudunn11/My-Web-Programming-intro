@@ -1,0 +1,24 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html>
+<head>
+    <script type="text/javascript">
+        function validator(){
+            if(document.buckysForm.thebox.checked)
+                alert("Yes it's checked");
+            else
+                alert("No it's not checked");
+        }
+    </script>
+</head>
+
+<body>
+
+<form name="buckysForm">
+    <input type="checkbox" name="thebox" />
+    <input type="button" value="press me!" onclick="validator()" /> 
+</form>
+
+</body>
+</html> 

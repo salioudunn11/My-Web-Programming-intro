@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Radio Button Example</title>
+</head>
+
+<body>
+
+    <h1 style="color:darkred;">
+        Fruits
+    </h1>
+
+    <h3>
+        Click the button to check which radio button is selected using a for loop.
+    </h3>
+
+    <form>
+        <input type="radio" name="fruit" value="Apple" id="apple"> Apple <br>
+        <input type="radio" name="fruit" value="Banana" id="banana"> Banana <br>
+        <input type="radio" name="fruit" value="Cherry" id="cherry"> Cherry <br><br>
+
+        <button type="button" onclick="checkRadio()"> Check Selection </button>
+    </form>
+    <br>
+
+    <div id="message"
+         style="color:green; font-size:18px; font-weight:bold;">
+    </div>
+
+    <script>
+
+        function checkRadio() {
+
+            var radios = document.getElementsByName('fruit');
+
+            for (var i = 0; i < radios.length; i++) {
+
+                if (radios[i].checked) {
+
+                    document.getElementById("message").innerHTML =
+                        radios[i].value + " radio button is selected.";
+
+                    return;
+                }
+            }
+
+            document.getElementById("message").innerHTML =
+                "No fruit is selected.";
+        }
+
+    </script>
+
+</body>
+</html>
